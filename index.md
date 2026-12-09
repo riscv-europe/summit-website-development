@@ -86,6 +86,9 @@ layout: default
           The previous editions of RISC-V Summit Europe were a great success in bringing the community together.
         </p>
         <div class="text-center mb-2">
+          <a href="summit/2026" class="btn btn-secondary btn-md">RISC-V Summit Europe 2026<br>8-12 June 2026, Bologna</a>
+        </div>
+        <div class="text-center mb-2">
           <a href="summit/2025" class="btn btn-secondary btn-md">RISC-V Summit Europe 2025<br>12-15 May 2025, Paris</a>
         </div>
         <div class="text-center mb-2">
