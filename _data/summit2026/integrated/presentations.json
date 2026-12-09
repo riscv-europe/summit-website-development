@@ -854,6 +854,7 @@
         "Bios": [
             "Troy Jones is the RISC-V CPU  IP Product Manager at Tenstorrent focused on accelerated compute and RISC-V IP. With 26+ years in embedded systems and semiconductor IP, he has led product strategy, adoption, and go-to-market efforts at Tenstorrent, Codasip, AMD, and Xilinx. He is known for translating technical depth into clear product direction, aligning roadmaps with market needs, and partnering across engineering, sales, and ecosystem teams. His experience spans RISC-V IP adoption, space-grade IP development, and Linux product leadership. A frequent industry speaker, Troy represents Tenstorrent at events such as RISC-V Summit and DAC, helping drive awareness, partnerships, and business growth."
         ],
+        "SlidesFileName": "2026-06-09-RISC-V-Summit-Europe-13h55-JONES-slides.pdf",
         "YouTube": "https://youtu.be/8WbgiZ31wNQ?si=KpEHFkL8zQfX8NXw"
     },
     {
@@ -948,6 +949,7 @@
         "Bios": [
             "Stefano Di Matteo received his M.Sc. (2019) and Ph.D. (2023) respectively in Electronic Engineering and Information Engineering from the University of Pisa. He is currently a tenure-track researcher in hardware implementation of Post-Quantum Cryptography at CEA in Grenoble. His research interests include hardware implementation of PQC with countermeasures against physical attacks, RISC-V architectures, and Instruction Set Extensions for PQC"
         ],
+        "SlidesFileName": "2026-06-10-RISC-V-Summit-Europe-10h45-DI-MATTEO-slides.pdf",
         "YouTube": "https://youtu.be/f26gqGWbxA8?si=IsR1_9xcn1UXuavZ"
     },
     {
