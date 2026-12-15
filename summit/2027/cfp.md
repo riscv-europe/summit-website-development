@@ -16,7 +16,7 @@ Two calls are now open:
  - The call for [submissions](#call-for-submissions), that will
    eventually be selected as poster or oral presentation.
  - The call for [academic demos](#demo-submissions), that will be
-   presenetd during breaks and lunches.
+   presented during breaks and lunches.
 
 A call for **side events** will also open shortly. This will be an
 oportunity to have your own open or closed event in Granada on
