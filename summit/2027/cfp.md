@@ -29,7 +29,7 @@ The important dates for **submissions** and **academic demos** are:
 - Author notification: **Friday April 16th, 2027, AOE**.
 - Deadline for final material for online publication (extended abstract, poster,
   and slides): **Monday May 31st, 2027, AOE**.
-- RISC-V Summit Europe: **June 14th-18th, 2027, in Granada**.
+- RISC-V Summit Europe: **June 14-18th, 2027, in Granada**.
 
 ## Call for Submissions
 
