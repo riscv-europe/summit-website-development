@@ -12,9 +12,26 @@ layout: summit2027
     lead = "Presentations on inspirational ideas and technical progress are invited to present at RISC-V Summit Europe in <b>Granada</b>, from <b>Monday June 14th to Thursday June 18th, 2027</b>."
 %}
 
-## Call for Submissions
+Two calls are now open:
+ - The call for [submissions](#call-for-submissions), that will
+   eventually be selected as poster or oral presentation.
+ - The call for [academic demos](#demo-submissions), that will be
+   presenetd during breaks and lunches.
 
-[**https\://riscv-europe.org/**](https://riscv-europe.org/) 
+A call for **side events** will also open shortly. This will be an
+oportunity to have your own open or closed event in Granada on
+**Friday June 18th**, for a full day or just for the morning.
+
+The important dates for **submissions** and **academic demos** are:
+- The submission system will open **before end of January 2027**.
+- Submission deadline: **Monday March 8th, 2027, [AOE (Anywhere on
+  Earth)](https://en.wikipedia.org/wiki/Anywhere_on_Earth)**.
+- Author notification: **Friday April 16th, 2027, AOE**.
+- Deadline for final material for online publication (extended abstract, poster,
+  and slides): **Monday May 31st, 2027, AOE**.
+- RISC-V Summit Europe: **June 14th-18th, 2027, in Granada**.
+
+## Call for Submissions
 
 Taking place from June 14-18th, 2027, the [RISC-V Summit
 Europe](https://riscv-europe.org/) will have a plenary session of
