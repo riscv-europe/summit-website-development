@@ -52,7 +52,7 @@ number of posters and demos during the event. With more than 750
 participants and around 100 posters in 2026, we are confident that
 this year’s edition will be a great event. Join us\!
 
-## Technical Submissions
+### Technical Submissions
 
 The RISC-V Summit Europe covers a broad spectrum of technical areas
 and domains. Attendees from industry, academia, research, SMEs, and
@@ -64,13 +64,13 @@ technical content are invited, whereas sales or marketing pitches are
 strongly discouraged in this call for submissions (but welcome in the
 exhibition). Submissions may include, but are not limited to present:
 
-* Timely research advances.  
-* Technical introduction to new technologies.  
-* Lessons learnt from adopting, engaging, designing, and/or developing RISC-V IPs (hardware or software).  
-* Industry vertical applications of RISC-V technologies (e.g., automotive, data centers, edge-AI, IoT…).  
-* Technical explorations of new RISC-V based products and services (not Marketing)  
-* Experiences of contributions to, or adoption of RISC-V hardware and software in commercial, open-source or education environments.  
-* Using AI to generate RISC-V architecture or RISC-V software tools (e.g. compilers)  
+* Timely research advances.
+* Technical introduction to new technologies.
+* Lessons learnt from adopting, engaging, designing, and/or developing RISC-V IPs (hardware or software).
+* Industry vertical applications of RISC-V technologies (e.g., automotive, data centers, edge-AI, IoT…).
+* Technical explorations of new RISC-V based products and services (not Marketing).
+* Experiences of contributions to, or adoption of RISC-V hardware and software in commercial, open-source or education environments.
+* Using AI to generate RISC-V architecture or RISC-V software tools (e.g. compilers).
 * Exposure of new research topics and PhD early stages.
 
 ### Topics of interest: 
@@ -107,7 +107,7 @@ to the PC chairs at
 before submitting. Please note, the same extended abstract may not be
 submitted to both review methods.
 
-#### Option 2: Non-Blind submission
+#### Option 1: Non-Blind submission
 
 Non-blind submissions are targeting contributions that are hard to
 anonymize, such as **presentations** of new commercial
@@ -131,7 +131,7 @@ templates are available in
 [this](https://github.com/riscv-europe/riscv-europe-summit-templates)
 Git repo.
 
-#### Option 1: Blind Submission
+#### Option 2: Blind Submission
 
 Blind submissions are targeting contributions highly related with
 Research, Development, and/or innovation (R\&D\&I) activities. No
@@ -193,10 +193,11 @@ outlet for connecting material.
 ## Important dates
 
 - Submission deadline: **Monday March 8th, 2027, [AOE (Anywhere on
-  Earth)](https://en.wikipedia.org/wiki/Anywhere_on_Earth).**
-- Author notification: **Friday April 16th, 2027, AOE.**
-- Final extended abstract, poster, and slides deadline: **Monday May 31st, 2027, AOE.**
-- RISC-V Summit Europe: **June 14th-18th, 2027, in Granada**
+  Earth)](https://en.wikipedia.org/wiki/Anywhere_on_Earth)**.
+- Author notification: **Friday April 16th, 2027, AOE**.
+- Final extended abstract, poster, and slides deadline: **Monday May
+  31st, 2027, AOE**.
+- RISC-V Summit Europe: **June 14th-18th, 2027, in Granada**.
 
 ##  Instructions for submission
 
