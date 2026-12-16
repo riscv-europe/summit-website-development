@@ -29,11 +29,11 @@ The important dates for **submissions** and **academic demos** are:
 - Author notification: **Friday April 16th, 2027, AOE**.
 - Deadline for final material for online publication (extended abstract, poster,
   and slides): **Monday May 31st, 2027, AOE**.
-- RISC-V Summit Europe: **June 14-18th, 2027, in Granada**.
+- RISC-V Summit Europe: **June 14-18, 2027, in Granada**.
 
 ## Call for Submissions
 
-Taking place from June 14-18th, 2027, the [RISC-V Summit
+Taking place from June 14-18, 2027, the [RISC-V Summit
 Europe](https://riscv-europe.org/) will have a plenary session of
 keynotes, panels, and technical talks, alongside an exhibition
 showcasing the latest developments across industry and research,
@@ -44,9 +44,9 @@ RISC-V computing in Europe, and additionally serve as a bridge between
 continents.
 
 After Barcelona (2023), Munich (2024), Paris (2025), and Bologna
-(2026), RISC-V Summit Europe is coming to Granada in 2027 between
-Monday June 14 and Friday 18. Like the previous events, our goal is to
-bring the RISC-V community in an event that promotes interaction
+(2026), RISC-V Summit Europe is coming to Granada in 2027, Monday June
+14th to Friday 18th. Like the previous events, our goal is to bring
+the RISC-V community together in an event that promotes interaction
 between participants. Our focus has always been to support a large
 number of posters and demos during the event. With more than 750
 participants and around 100 posters in 2026, we are confident that
@@ -57,11 +57,11 @@ this year’s edition will be a great event. Join us\!
 The RISC-V Summit Europe covers a broad spectrum of technical areas
 and domains. Attendees from industry, academia, research, SMEs, and
 open source communities will come together to exchange knowledge,
-ideas, technologies, and research. Therefore, the Program Committee
-brings the possibility to contributors of submitting their work either
-for blind or non-blind review. Submissions with a strong focus on
-technical content are invited, whereas sales or marketing pitches are
-strongly discouraged in this call for submissions (but welcome in the
+ideas, technologies, and research. The Program Committee brings the
+possibility to contributors of submitting their work either for blind
+or non-blind review. Submissions with a strong focus on technical
+content are invited, whereas sales or marketing pitches are strongly
+discouraged in this call for submissions (but welcome in the
 exhibition). Submissions may include, but are not limited to present:
 
 * Timely research advances.
@@ -97,11 +97,11 @@ Any submission should address one of the following RISC-V topics of interest:
 
 ### Submission format:
 
-The Program Committee **will accept most contributions as posters**
-and some selected submissions for presentations. The submitted
-extended abstracts shall be publishable standalone short papers, not
-summaries for longer upcoming papers. Any question whether a
-submission should apply to blind or non-blind review should be asked
+The Program Committee **will accept a large number of contributions as
+posters** and some selected submissions for presentations. The
+submitted extended abstracts shall be publishable standalone short
+papers, not summaries for longer upcoming papers. Any question whether
+a submission should apply to blind or non-blind review should be asked
 to the PC chairs at
 [europe-summit-cfp@riscv.org](mailto:europe-summit-cfp@riscv.org)
 before submitting. Please note, the same extended abstract may not be
@@ -197,7 +197,7 @@ outlet for connecting material.
 - Author notification: **Friday April 16th, 2027, AOE**.
 - Final extended abstract, poster, and slides deadline: **Monday May
   31st, 2027, AOE**.
-- RISC-V Summit Europe: **June 14th-18th, 2027, in Granada**.
+- RISC-V Summit Europe: **June 14th-18, 2027, in Granada**.
 
 ##  Instructions for submission
 
