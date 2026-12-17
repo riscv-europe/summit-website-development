@@ -22,7 +22,8 @@ A call for **side events** will also open shortly. This will be an
 opportunity to have your own open or closed event in Granada on
 **Friday June 18th**, for a full day or just for the morning.
 
-The important dates for **submissions** and **academic demos** are:
+The important dates for **technical submissions** and **academic
+demos** are:
 - The submission system will open **before end of January 2027**.
 - Submission deadline: **Monday March 8th, 2027, [AOE (Anywhere on
   Earth)](https://en.wikipedia.org/wiki/Anywhere_on_Earth)**.
@@ -97,7 +98,7 @@ Any submission should address one of the following RISC-V topics of interest:
 The Program Committee **will accept a large number of contributions as
 posters**, which will be on display during coffee and lunch breaks of
 a given day. Some **selected submissions will be accepted for on stage
-presentations**.
+presentation**.
 
 The submitted extended abstracts shall be publishable standalone short
 papers, not summaries for longer upcoming papers.  Any question
@@ -184,7 +185,7 @@ Share a link to a short video of your proposed demonstration. This
 does not have to be of very high quality and be the final
 demonstration, but it is important for the Program Committee to
 understand the maturity and the learning from your demonstration. Just
-use your powerful smartphone to show us what you plan to present \!
+use your powerful smartphone to show us what you plan to present\!
 
 ## Presentation format
 
