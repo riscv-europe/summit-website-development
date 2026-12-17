@@ -73,26 +73,23 @@ exhibition). Submissions may include, but are not limited to present:
 * Using AI to generate RISC-V architecture or RISC-V software tools (e.g. compilers).
 * Exposure of new research topics and PhD early stages.
 
-### Topics of interest: 
+### Topics of interest:
 
 Any submission should address one of the following RISC-V topics of interest:
 
-* Security and functional safety   
-* Energy efficiency and green computing  
-* High-performance computing  
-* Vertical application domain (e.g. Embedded systems, IoT, edge computing, automotive, cloud computing)  
-* Open-source chip design flow (hardware, processes, tools…)  
-* AI-driven chip design flow (hardware, processes, tools…)  
-* Operating system and software ecosystem  
-* Compilation and code optimization  
-* AI-driven code generation  
-* Verification and formal methods  
-* AI-driven verification and formal methods  
-* Systems-on-Chip, cores, RISC-V ISA extensions, accelerators, peripherals  
-* Hardware/software co-design  
-* AI-driven hardware/software co-design  
-* RISC-V related educational activities  
-* Contributions/Advancements from publicly funded projects  
+* Security and functional safety
+* Energy efficiency and green computing
+* High-performance computing
+* Vertical application domain (e.g. Embedded systems, IoT, edge computing, automotive, cloud computing)
+* Open-source chip design flow (hardware, processes, tools…)
+* Operating system and software ecosystem
+* Compilation and code optimization
+* Verification and formal methods
+* Systems-on-Chip, cores, RISC-V ISA extensions, accelerators, peripherals
+* Hardware/software co-design
+* AI-driven and/or AI-assisted advances and experiences on the above topics
+* RISC-V related educational activities
+* Contributions/Advancements from publicly funded projects
 * Spin-off experiences: from research to industry
 
 ### Submission format:
@@ -112,9 +109,9 @@ submitted to both review methods.
 Non-blind submissions are targeting contributions that are hard to
 anonymize, such as **presentations** of new commercial
 products/services (technical focus, not commercial or marketing),
-which contain technical insights, or presentations of publicly funded
-projects. These submissions must be relevant for the community by
-contributing to strengthening the ecosystem, or allowing to enable
+which contain technical insights, or presentations explaining publicly
+funded projects. These submissions must be relevant for the community
+by contributing to strengthening the ecosystem, or allowing to enable
 and/or foster industry adoption. Commercial marketing contributions
 are very much welcome in our event but only accessible as part of the
 sponsoring packages.
@@ -136,12 +133,14 @@ Git repo.
 Blind submissions are targeting contributions highly related with
 Research, Development, and/or innovation (R\&D\&I) activities. No
 matter whether the activity is developed by a research, academic, or
-industrial institution.
+industrial institution. This category includes **technical
+contributions supported by publicly funded projects**.
+
 
 **Submissions for blind review must be anonymized**, removing any
 detail that may indicate the authors of the extended abstract or their
-affiliation. This information can be included in the final submission
-after acceptance.
+affiliation. This information will be included in the final extended
+abstract after acceptance.
 
 Submissions should be provided as a two page *extended abstract*. The
 templates are available
