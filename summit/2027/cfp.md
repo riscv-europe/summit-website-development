@@ -13,8 +13,8 @@ layout: summit2027
 %}
 
 Two calls are now open:
- - The call for [submissions](#call-for-submissions), that will
-   eventually be selected as poster or oral presentation.
+ - The call for [technical submissions](#call-for-submissions), that
+   will eventually be selected as poster or oral presentation.
  - The call for [academic demos](#demo-submissions), that will be
    presented during breaks and lunches.
 
