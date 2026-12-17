@@ -194,6 +194,10 @@ area (similar as the poster sessions). To make possible live demos,
 the organization will provide one table, one back panel for a poster,
 and a power outlet for connecting material.
 
+The Summit is about bringing the community together and fostering
+networking. Therefore accepted **presentations** must be delivered in
+person, on stage. Remote presentations will not be allowed.
+
 ## Important dates
 
 - Submission deadline: **Monday March 8th, 2027, [AOE (Anywhere on
